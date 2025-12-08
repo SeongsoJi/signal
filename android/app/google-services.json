@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "343939979000",
+    "project_id": "herenow-788c2",
+    "storage_bucket": "herenow-788c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:343939979000:android:7c9e68ac9cbb1c4d980d0d",
+        "android_client_info": {
+          "package_name": "com.example.herenow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "343939979000-aoa1uqcst0i80rnlbpn057g08lkim7ca.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.herenow",
+            "certificate_hash": "748b8d2badfa8fb47a8d324afdae7c3ae9e6c8e9"
+          }
+        },
+        {
+          "client_id": "343939979000-59aaj3j4n0oh9rsarc76rt68jd5m25dl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA14wmbOVUHQYYG6FtvBO0a__7XqNTV29Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "343939979000-59aaj3j4n0oh9rsarc76rt68jd5m25dl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "343939979000-v1a2ndip63a9qeis8m816h70uocgm97q.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.herenow"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
